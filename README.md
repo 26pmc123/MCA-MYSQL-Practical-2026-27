@@ -6,8 +6,8 @@ A collection of daily MySQL practical exercises, SQL queries, database creation 
 
 | **Detail** | **Information** |
 |---|---|
-| **Name** | Bilbin B Thomas |
-| **Register Number** | 26PMC120 |
+| **Name** | Cyrus P Kuruvilla |
+| **Register Number** | 26PMC123 |
 | **Programme** | Master of Computer Applications (MCA) |
 | **Academic Year** | 2026–2027 |
 
