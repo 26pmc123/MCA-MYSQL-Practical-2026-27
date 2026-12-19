@@ -1,0 +1,1 @@
+insert into department(department_name,building)values('science','block c'),('arts','block d');
